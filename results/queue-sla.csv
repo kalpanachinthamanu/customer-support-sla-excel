@@ -1,0 +1,5 @@
+Queue,Tickets,Closed,Met,Missed,SLA_Met_Pct,Avg_Resolution_Hours
+Billing,147,137,52,85,38.0,24.73
+Delivery,156,143,69,74,48.3,24.50
+Accounts,146,138,59,79,42.8,25.93
+Technical,151,131,33,98,25.2,32.60
